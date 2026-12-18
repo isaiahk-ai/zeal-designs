@@ -26,7 +26,7 @@
 
     <meta name="twitter:card" content="summary_large_image">
 
-    <link rel="stylesheet" href="{{ asset('css/site.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/site.css') }}?v={{ filemtime(public_path('css/site.css')) }}">
 
     @stack('head')
     <script type="application/ld+json">
