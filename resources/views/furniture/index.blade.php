@@ -6,6 +6,7 @@
 @section('canonical', route('furniture.index', $active === 'all' ? [] : ['category' => $active]))
 
 @section('content')
+    @php($photos = config('site.furniture_photos', []))
     <section aria-labelledby="furniture-heading">
         <h1 id="furniture-heading">
             {{ $active === 'all' ? 'Furniture we can make' : $categories[$active] . ' furniture' }}
@@ -36,10 +37,21 @@
 
         <ul id="furniture-list">
             @forelse ($items as $item)
-                <li>
-                    <strong>{{ $item->name }}</strong>
-                    <span class="category">{{ $item->category->name }}</span>
-                    <span>{{ $item->description }}</span>
+                @php($photo = $photos[$item->slug] ?? null)
+                <li class="work-card furniture-card">
+                    @if ($photo)
+                        <img src="/{{ ltrim($photo['src'], '/') }}"
+                             alt="{{ $photo['alt'] }}"
+                             width="600" height="450" loading="lazy" decoding="async">
+                    @endif
+                    <div class="work-card__body">
+                        <p class="work-card__cat">{{ $item->category->name }}</p>
+                        <h2 class="work-card__title">{{ $item->name }}</h2>
+                        <p class="work-card__cap">{{ $item->description }}</p>
+                        <p class="furniture-card__cta">
+                            <a class="link-arrow" href="{{ route('contact') }}">Enquire about {{ strtolower($item->name) }} →</a>
+                        </p>
+                    </div>
                 </li>
             @empty
                 <li class="empty-state">No furniture in this category yet.</li>

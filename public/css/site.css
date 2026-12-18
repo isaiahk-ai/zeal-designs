@@ -520,6 +520,10 @@ html {
   .service-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
+
+  .service-grid--2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 /* ---------- Process steps ---------- */
@@ -947,38 +951,35 @@ html {
 
 #furniture-list {
   display: grid;
-  gap: var(--space-small);
+  gap: var(--space-large);
   padding: 0;
   margin-top: var(--space-large);
   list-style: none;
-}
-
-#furniture-list li {
-  padding: var(--space-medium);
-  background-color: var(--colour-surface);
-  border-left: 4px solid var(--colour-accent);
-  border-radius: var(--border-radius);
-}
-
-#furniture-list strong {
-  display: block;
-  margin-bottom: 0.25rem;
-  color: var(--colour-text);
-}
-
-#furniture-list .category {
-  display: inline-block;
-  margin-bottom: 0.25rem;
-  color: var(--colour-accent);
-  font-size: 0.85rem;
-  font-weight: 700;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
+  grid-template-columns: 1fr;
 }
 
 #furniture-list .empty-state {
-  border-left-color: var(--colour-border);
+  padding: var(--space-medium);
+  background-color: var(--colour-surface);
+  border-left: 4px solid var(--colour-border);
+  border-radius: var(--border-radius);
   color: var(--colour-muted);
+}
+
+.furniture-card__cta {
+  margin: var(--space-small) 0 0;
+}
+
+@media (min-width: 700px) {
+  #furniture-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1000px) {
+  #furniture-list {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
 }
 
 .category {

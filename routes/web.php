@@ -12,7 +12,14 @@ use App\Http\Controllers\Admin\ProjectController as AdminProjectController;
 
 Route::view('/', 'pages.home')->name('home');
 Route::view('/about', 'pages.about')->name('about');
-Route::view('/interior-solutions', 'pages.interior')->name('interior');
+Route::get('/interior-solutions', function () {
+    return view('pages.interior', [
+        'showcase' => App\Models\Project::whereIn('category', ['Interiors', 'Bathrooms'])
+            ->orderBy('sort_order')
+            ->take(6)
+            ->get(),
+    ]);
+})->name('interior');
 Route::view('/repairs', 'pages.repairs')->name('repairs');
 Route::get('/our-work', [ProjectController::class, 'index'])->name('work');
 Route::get('/our-work/{project}', [ProjectController::class, 'show'])->name('work.show');

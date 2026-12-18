@@ -22,6 +22,31 @@ return [
     'about_image'  => 'images/work/about-workshop.jpg',
     'about_alt'    => 'Work in progress on site: a slatwall display unit being fitted, with tools and wiring visible, built by Zeal Designs.',
 
+    // Catalogue photos for furniture items, keyed by item slug.
+    // Items without an entry render as text-only cards.
+    'furniture_photos' => [
+        'wardrobes' => [
+            'src' => 'images/work/about-wardrobe.jpg',
+            'alt' => 'White fitted wardrobe with open shelves and drawers.',
+        ],
+        'dressing-tables' => [
+            'src' => 'images/work/furniture-dressing-table.jpg',
+            'alt' => 'Wooden dressing table with mirror and storage drawers.',
+        ],
+        'tv-stands' => [
+            'src' => 'images/work/furniture-tv-stand.jpg',
+            'alt' => 'Floating TV console with drawers mounted below the screen.',
+        ],
+        'study-desks' => [
+            'src' => 'images/work/about-study.jpg',
+            'alt' => 'Study desk with overhead cabinets and shelving above.',
+        ],
+        'shelving-units' => [
+            'src' => 'images/work/furniture-shelving.jpg',
+            'alt' => 'Grey wardrobe interior fitted with shelves and drawers.',
+        ],
+    ],
+
     // About page image column — recent work shown beside the story.
     // Swap or append entries as new photos arrive. w/h prevent layout shift.
     'about_gallery' => [
