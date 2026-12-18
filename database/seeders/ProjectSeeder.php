@@ -226,6 +226,10 @@ Custom sizing means no wasted centimetres \\u2014 the unit fits the space exactl
         ];
 
         foreach ($projects as $data) {
+            // Stagger timestamps by display order so the homepage
+            // "Recently completed" (latest three) shows the top-ranked projects.
+            $data["created_at"] = now()->subMinutes($data["sort_order"] - 1);
+            $data["updated_at"] = $data["created_at"];
             Project::updateOrCreate(["slug" => $data["slug"]], $data);
         }
 
