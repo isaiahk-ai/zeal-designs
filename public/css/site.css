@@ -1427,8 +1427,8 @@ input[type="file"] {
 
 .country-block svg {
   display: block;
-  width: 16px;
-  height: 11px;
+  width: 22px;
+  height: 15px;
   border-radius: 1px;
   box-shadow: 0 0 0 1px rgba(36, 33, 29, 0.15);
   margin-bottom: 0.4rem;
