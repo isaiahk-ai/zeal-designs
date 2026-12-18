@@ -12,7 +12,7 @@
         @endif
 
         <img
-            src="{{ Storage::disk('public')->url($project->image_path) }}"
+            src="/storage/{{ ltrim($project->image_path, '/') }}"
             alt="{{ $project->image_alt }}"
             width="1200"
             height="900"

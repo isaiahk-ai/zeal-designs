@@ -29,7 +29,7 @@
                     <li class="project-card">
                         <a href="{{ route('work.show', $project) }}">
                             <img
-                                src="{{ Storage::disk('public')->url($project->image_path) }}"
+                                src="/storage/{{ ltrim($project->image_path, '/') }}"
                                 alt="{{ $project->image_alt }}"
                                 width="640"
                                 height="480"

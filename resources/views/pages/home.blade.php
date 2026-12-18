@@ -138,7 +138,7 @@
                     <li class="work-card">
                         <a href="{{ route('work.show', $project) }}">
                             @if ($project->image_path)
-                                <img src="{{ \Illuminate\Support\Facades\Storage::disk('public')->url($project->image_path) }}"
+                                <img src="/storage/{{ ltrim($project->image_path, '/') }}"
                                      alt="{{ $project->image_alt }}"
                                      width="600" height="450" loading="lazy" decoding="async">
                             @endif
