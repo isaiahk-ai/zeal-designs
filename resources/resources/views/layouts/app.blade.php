@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>@yield('title', config('site.name') . ' | ' . config('site.tagline'))</title>
+    <meta name="description" content="@yield('description', 'Custom furniture, fitted interiors and furniture repairs from ' . config('site.name') . '. Request a quotation for your project.')">
+
+    @hasSection('robots')
+        <meta name="robots" content="@yield('robots')">
+    @endif
+
+    <link rel="canonical" href="@yield('canonical', url()->current())">
+
+    <link rel="icon" href="{{ asset('favicon.svg') }}" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="{{ asset('apple-touch-icon.png') }}">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="{{ config('site.name') }}">
+    <meta property="og:title" content="@yield('title', config('site.name'))">
+    <meta property="og:description" content="@yield('description', 'Custom furniture, fitted interiors and furniture repairs in ' . config('site.service_area') . '.')">
+    <meta property="og:url" content="{{ url()->current() }}">
+    @hasSection('og_image')
+        <meta property="og:image" content="@yield('og_image')">
+    @endif
+
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="stylesheet" href="{{ asset('css/site.css') }}">
+
+    @stack('head')
+    <script type="application/ld+json">
+    {
+        "@@context": "https://schema.org",
+        "@type": "FurnitureStore",
+        "name": @json(config('site.name')),
+        "description": @json(config('site.tagline') . ', serving ' . config('site.service_area') . '.'),
+        "url": @json(url('/')),
+        "areaServed": @json(config('site.service_area')),
+        @if (config('site.phone'))
+        "telephone": @json(config('site.phone')),
+        @endif
+        @if (config('site.email'))
+        "email": @json(config('site.email')),
+        @endif
+        @if (config('site.town'))
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": @json(config('site.town')),
+            "addressCountry": "KE"
+        },
+        @endif
+        "priceRange": "KES"
+    }
+    </script>
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+        <a class="brand" href="{{ route('home') }}">
+            <svg class="brand__mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                <rect x="3" y="3" width="26" height="26" rx="4" stroke="currentColor" stroke-width="2"/>
+                <path d="M10 22 L16 10 L22 22" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M13 17 H19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+            {{ config('site.name') }}
+        </a>
+
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+            Menu
+        </button>
+
+        <nav id="primary-nav" aria-label="Main navigation">
+            <ul data-open="false">
+                <li><a href="{{ route('furniture.index') }}">Furniture</a></li>
+                <li><a href="{{ route('interior') }}">Interior Solutions</a></li>
+                <li><a href="{{ route('repairs') }}">Repairs</a></li>
+                <li><a href="{{ route('work') }}">Our Work</a></li>
+                <li><a href="{{ route('about') }}">About</a></li>
+                <li><a href="{{ route('contact') }}">Contact</a></li>
+
+                @if (config('site.expo_url'))
+                    <li>
+                        <a href="{{ config('site.expo_url') }}" rel="noopener">
+                            Exhibition Stands <span aria-hidden="true">↗</span>
+                        </a>
+                    </li>
+                @endif
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        @include('layouts.partials.flash')
+    </div>
+
+    <main id="main-content" tabindex="-1">
+        @yield('content')
+    </main>
+
+    <footer class="site-footer">
+        <div class="site-footer-inner">
+            <div>
+                <p><strong>{{ config('site.name') }}</strong></p>
+                <p>{{ config('site.tagline') }}, {{ config('site.service_area') }}.</p>
+            </div>
+
+            <div>
+                <h4>Explore</h4>
+                <ul>
+                    <li><a href="{{ route('furniture.index') }}">Furniture</a></li>
+                    <li><a href="{{ route('interior') }}">Interior solutions</a></li>
+                    <li><a href="{{ route('repairs') }}">Repairs</a></li>
+                    <li><a href="{{ route('work') }}">Our work</a></li>
+                    <li><a href="{{ route('about') }}">About</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4>Contact</h4>
+                <ul>
+                    @if (config('site.phone'))
+                        <li><a href="tel:{{ config('site.phone') }}">{{ config('site.phone') }}</a></li>
+                    @endif
+                    @if (config('site.email'))
+                        <li><a href="mailto:{{ config('site.email') }}">{{ config('site.email') }}</a></li>
+                    @endif
+                    <li><a href="{{ route('contact') }}">Request a quote</a></li>
+                    <li><a href="{{ route('privacy') }}">Privacy policy</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <p>&copy; {{ date('Y') }} {{ config('site.name') }}.</p>
+    </footer>
+
+    <script>
+        (function () {
+            var toggle = document.querySelector('.nav-toggle');
+            var nav = document.querySelector('#primary-nav ul');
+            if (!toggle || !nav) return;
+            toggle.addEventListener('click', function () {
+                var open = nav.getAttribute('data-open') === 'true';
+                nav.setAttribute('data-open', open ? 'false' : 'true');
+                toggle.setAttribute('aria-expanded', open ? 'false' : 'true');
+            });
+        })();
+    </script>
+</body>
+</html>
