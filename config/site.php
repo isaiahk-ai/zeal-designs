@@ -19,6 +19,9 @@ return [
     'hero_image'   => 'images/work/celin-resized.jpg',
     'hero_alt'     => 'White gypsum ceiling with recessed timber slat accents and a square wood-panel inlay, crafted by Zeal Designs.',
 
+    'about_image'  => 'images/work/about-workshop.jpg',
+    'about_alt'    => 'Work in progress on site: a slatwall display unit being fitted, with tools and wiring visible, built by Zeal Designs.',
+
     // About page image column — recent work shown beside the story.
     // Swap or append entries as new photos arrive. w/h prevent layout shift.
     'about_gallery' => [
