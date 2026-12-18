@@ -20,9 +20,8 @@
     <meta property="og:title" content="@yield('title', config('site.name'))">
     <meta property="og:description" content="@yield('description', 'Custom furniture, fitted interiors and furniture repairs in ' . config('site.service_area') . '.')">
     <meta property="og:url" content="{{ url()->current() }}">
-    @hasSection('og_image')
-        <meta property="og:image" content="@yield('og_image')">
-    @endif
+    <meta property="og:image" content="@yield('og_image', asset('images/work/social-share.jpg'))">
+    <meta property="og:image:alt" content="{{ config('site.name') }} — custom furniture and fitted interiors">
 
     <meta name="twitter:card" content="summary_large_image">
 

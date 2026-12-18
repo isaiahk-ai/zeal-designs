@@ -18,6 +18,37 @@ return [
     // shows a labelled placeholder. Never use stock or supplier images here.
     'hero_image'   => 'images/work/celin-resized.jpg',
     'hero_alt'     => 'White gypsum ceiling with recessed timber slat accents and a square wood-panel inlay, crafted by Zeal Designs.',
-    'about_image'  => 'images/work/wardrobe.jpeg',
-    'about_alt'    => 'Fitted wardrobe with sliding doors, built by Zeal Designs in Nairobi.',
+
+    // About page image column — recent work shown beside the story.
+    // Swap or append entries as new photos arrive. w/h prevent layout shift.
+    'about_gallery' => [
+        [
+            'src'     => 'images/work/about-wardrobe.jpg',
+            'w'       => 720,
+            'h'       => 960,
+            'alt'     => 'Open white fitted wardrobe with shelves and drawers, built by Zeal Designs.',
+            'caption' => 'Fitted wardrobe with shelves and drawers',
+        ],
+        [
+            'src'     => 'images/work/about-study.jpg',
+            'w'       => 1400,
+            'h'       => 911,
+            'alt'     => 'Wooden overhead cabinets above a study desk, built by Zeal Designs.',
+            'caption' => 'Overhead cabinets and study desk',
+        ],
+        [
+            'src'     => 'images/work/about-tv-unit.jpg',
+            'w'       => 743,
+            'h'       => 1400,
+            'alt'     => 'TV wall unit with smoked glass doors and grey drawers by Zeal Designs.',
+            'caption' => 'TV wall unit with smoked-glass doors',
+        ],
+        [
+            'src'     => 'images/work/about-bathroom.jpg',
+            'w'       => 679,
+            'h'       => 1280,
+            'alt'     => 'Grey-tiled bathroom with shower enclosure fitted by Zeal Designs.',
+            'caption' => 'Bathroom tiling and fittings',
+        ],
+    ],
 ];

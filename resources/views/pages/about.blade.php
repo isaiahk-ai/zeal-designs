@@ -128,20 +128,15 @@
             </div>
 
             <aside class="about-gallery" aria-label="Recent work by Zeal Designs">
-                @if (config('site.about_image'))
+                @foreach (config('site.about_gallery', []) as $shot)
                     <figure>
-                        <img src="{{ asset(config('site.about_image')) }}"
-                             alt="{{ config('site.about_alt') }}"
-                             width="899" height="1599" loading="lazy">
-                        <figcaption>Fitted wardrobe with sliding doors</figcaption>
+                        <img src="{{ asset($shot['src']) }}"
+                             alt="{{ $shot['alt'] }}"
+                             width="{{ $shot['w'] }}" height="{{ $shot['h'] }}"
+                             loading="lazy">
+                        <figcaption>{{ $shot['caption'] }}</figcaption>
                     </figure>
-                @endif
-                <figure>
-                    <img src="{{ asset('images/work/celin-resized.jpg') }}"
-                         alt="{{ config('site.hero_alt') }}"
-                         width="1599" height="903" loading="lazy">
-                    <figcaption>Gypsum ceiling with timber accents</figcaption>
-                </figure>
+                @endforeach
             </aside>
         </div>
     </section>
