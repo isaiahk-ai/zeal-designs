@@ -32,13 +32,13 @@ return [
         [
             'src'     => 'images/work/about-study.jpg',
             'w'       => 1400,
-            'h'       => 857,
+            'h'       => 788,
             'alt'     => 'Wooden overhead cabinets above a study desk, built by Zeal Designs.',
             'caption' => 'Overhead cabinets and study desk',
         ],
         [
             'src'     => 'images/work/about-tv-unit.jpg',
-            'w'       => 761,
+            'w'       => 787,
             'h'       => 1400,
             'alt'     => 'TV wall unit with smoked glass doors and grey drawers by Zeal Designs.',
             'caption' => 'TV wall unit with smoked-glass doors',
@@ -46,7 +46,7 @@ return [
         [
             'src'     => 'images/work/about-bathroom.jpg',
             'w'       => 679,
-            'h'       => 1249,
+            'h'       => 1209,
             'alt'     => 'Grey-tiled bathroom with shower enclosure fitted by Zeal Designs.',
             'caption' => 'Bathroom tiling and fittings',
         ],
