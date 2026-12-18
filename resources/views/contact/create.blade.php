@@ -27,10 +27,13 @@
             </div>
         @endif
 
-        @if (config('site.phone') || config('site.email'))
+        @if (config('site.phone') || config('site.whatsapp') || config('site.email'))
             <ul>
                 @if (config('site.phone'))
                     <li>Phone: <a href="tel:{{ config('site.phone') }}">{{ config('site.phone') }}</a></li>
+                @endif
+                @if (config('site.whatsapp'))
+                    <li>WhatsApp: <a href="https://wa.me/{{ config('site.whatsapp') }}" target="_blank" rel="noopener">+{{ config('site.whatsapp') }}</a></li>
                 @endif
                 @if (config('site.email'))
                     <li>Email: <a href="mailto:{{ config('site.email') }}">{{ config('site.email') }}</a></li>

@@ -123,6 +123,9 @@
                         @if (config('site.phone'))
                             <li><a href="tel:{{ config('site.phone') }}">{{ config('site.phone') }}</a></li>
                         @endif
+                        @if (config('site.whatsapp'))
+                            <li><a href="https://wa.me/{{ config('site.whatsapp') }}" target="_blank" rel="noopener">Chat on WhatsApp</a></li>
+                        @endif
                         @if (config('site.email'))
                             <li><a href="mailto:{{ config('site.email') }}">{{ config('site.email') }}</a></li>
                         @endif
