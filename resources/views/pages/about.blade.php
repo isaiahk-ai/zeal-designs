@@ -1,38 +1,120 @@
 @extends('layouts.app')
 
 @section('title', 'About ' . config('site.name'))
-@section('description', 'Learn about ' . config('site.name') . ', a furniture and interior workshop making pieces to your measurements across ' . config('site.service_area') . '.')
+@section('description', 'The story behind Zeal Designs — 5+ years of furniture craftsmanship across Kenya, Nigeria and Ethiopia, building custom furniture to your measurements.')
 
 @section('content')
     <section aria-labelledby="about-heading">
-        <p class="eyebrow">About us</p>
-        <h1 id="about-heading">Furniture made to fit the room it is built for.</h1>
+        <p class="eyebrow">Our story</p>
+        <h1 id="about-heading">Turning ideas into beautiful spaces.</h1>
 
         <p>
-            {{ config('site.name') }} designs, builds and repairs furniture for homes and
-            workspaces across {{ config('site.service_area') }}. We make pieces to your
-            measurements — not off a shelf — so each item fits the space it is built for.
+            At ZEAL DESIGNS, our story is built on passion, creativity, hard work and a
+            commitment to quality craftsmanship.
         </p>
 
         <p>
-            Our work covers three areas: fitted interiors such as wardrobes and kitchen
-            cabinets, standalone furniture like beds, tables and seating, and repairs or
-            restoration for furniture you already own.
+            My journey in the carpentry and furniture industry began with a passion for
+            transforming raw materials into beautiful, functional and long-lasting pieces
+            of furniture. Over the years, this passion has developed into more than 5
+            years of hands-on professional experience in carpentry, furniture
+            manufacturing, cabinetry and interior installations.
         </p>
 
-        <h2>How a project works</h2>
         <p>
-            Every project starts with a conversation about your space and what you need.
-            We measure, advise on materials and finishes, and you receive a design with a
-            clear quote before any work begins. The piece is then made in the workshop and
-            finished by hand, before being delivered and fitted in your space.
+            Throughout my career, I have gained valuable work experience in Kenya, Nigeria
+            and Ethiopia, exposing me to different working environments, design
+            preferences, construction standards and approaches to furniture craftsmanship.
+            This international exposure has strengthened my adaptability, technical skills
+            and understanding of the furniture and interior design industry.
         </p>
 
-        <h2>Materials and approach</h2>
+        <h2>International Experience</h2>
+        <ul class="country-list">
+            <li class="country-chip">
+                <svg viewBox="0 0 24 16" aria-hidden="true" focusable="false">
+                    <rect width="24" height="5.33" fill="#101010"/>
+                    <rect y="5.33" width="24" height="1.34" fill="#FFFFFF"/>
+                    <rect y="6.67" width="24" height="6.66" fill="#BB0000"/>
+                    <rect y="13.33" width="24" height="1.34" fill="#FFFFFF"/>
+                    <rect y="14.67" width="24" height="5.33" fill="#006600"/>
+                    <ellipse cx="12" cy="8" rx="3.1" ry="5.1" fill="#BB0000" stroke="#FFFFFF" stroke-width="0.7"/>
+                    <ellipse cx="12" cy="8" rx="1.5" ry="4" fill="#101010"/>
+                    <path d="M12 3.9 V12.1" stroke="#FFFFFF" stroke-width="0.7"/>
+                    <path d="M9.6 5.8 L14.4 10.2 M14.4 5.8 L9.6 10.2" stroke="#FFFFFF" stroke-width="0.55"/>
+                </svg>
+                Kenya
+            </li>
+            <li class="country-chip">
+                <svg viewBox="0 0 24 16" aria-hidden="true" focusable="false">
+                    <rect width="8" height="16" fill="#008751"/>
+                    <rect x="8" width="8" height="16" fill="#FFFFFF"/>
+                    <rect x="16" width="8" height="16" fill="#008751"/>
+                </svg>
+                Nigeria
+            </li>
+            <li class="country-chip">
+                <svg viewBox="0 0 24 16" aria-hidden="true" focusable="false">
+                    <rect width="24" height="5.33" fill="#078930"/>
+                    <rect y="5.33" width="24" height="5.34" fill="#FCDD09"/>
+                    <rect y="10.67" width="24" height="5.33" fill="#DA121A"/>
+                    <circle cx="12" cy="8" r="3.2" fill="#0F47AF"/>
+                    <polygon points="12,6.4 12.36,7.51 13.52,7.51 12.58,8.19 12.94,9.29 12,8.61 11.06,9.29 11.42,8.19 10.48,7.51 11.64,7.51" fill="#FCDD09"/>
+                </svg>
+                Ethiopia
+            </li>
+        </ul>
+
         <p>
-            We work in solid wood and agreed finishes, chosen to suit the piece and the
-            room. Dimensions, materials and pricing are discussed and agreed for each
-            project — there is no fixed price list, because no two pieces are the same.
+            My practical experience includes designing, manufacturing and installing
+            custom kitchens, wardrobes, TV stands, cabinets, office furniture, storage
+            units and other bespoke furniture solutions.
+        </p>
+
+        <p>
+            From taking measurements and selecting materials to cutting, assembling,
+            finishing and installation, I approach every project with attention to detail
+            and a commitment to quality.
+        </p>
+
+        <p>
+            I believe great furniture is not simply about appearance. It is about
+            combining creativity, functionality, durability and precision to create
+            spaces that people enjoy living and working in.
+        </p>
+
+        <h2>The Vision Behind ZEAL DESIGNS</h2>
+        <p>
+            ZEAL DESIGNS was inspired by the desire to bring creativity, quality and
+            modern craftsmanship together.
+        </p>
+        <p>
+            Our vision is to provide beautiful, practical and affordable furniture and
+            interior solutions that transform homes, offices and commercial spaces.
+        </p>
+        <p>
+            We believe every space has potential, and every client deserves a design that
+            reflects their personality, needs and lifestyle.
+        </p>
+
+        <h2>Our Commitment</h2>
+        <p>At ZEAL DESIGNS, we are committed to:</p>
+        <ul>
+            <li>Excellent workmanship and attention to detail.</li>
+            <li>Creative and modern furniture designs.</li>
+            <li>Quality materials and durable finishes.</li>
+            <li>Functional solutions for different spaces.</li>
+            <li>Professional service and customer satisfaction.</li>
+        </ul>
+
+        <h2>Our Mission</h2>
+        <p>
+            To transform ideas into reality through creativity, craftsmanship and quality,
+            delivering furniture and interior solutions that stand the test of time.
+        </p>
+
+        <p class="story-tagline">
+            ZEAL DESIGNS &ndash; Designed with Passion. Crafted with Precision. Built to Last.
         </p>
 
         <div class="cta-panel">

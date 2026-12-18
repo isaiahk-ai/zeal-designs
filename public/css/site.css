@@ -1407,3 +1407,44 @@ input[type="file"] {
     scroll-behavior: auto !important;
   }
 }
+
+/* ---------- About: international experience + story tagline ---------- */
+.country-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-small) var(--space-medium);
+  list-style: none;
+  padding: 0;
+  margin: var(--space-medium) 0 var(--space-large);
+}
+
+.country-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.5rem 0.9rem;
+  background: var(--colour-surface);
+  border: 1px solid var(--colour-border);
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: var(--colour-text);
+}
+
+.country-chip svg {
+  width: 24px;
+  height: 16px;
+  display: block;
+  border-radius: 2px;
+  box-shadow: 0 0 0 1px rgba(36, 33, 29, 0.15);
+}
+
+.story-tagline {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.15rem;
+  color: var(--colour-accent);
+  border-top: 1px solid var(--colour-border);
+  padding-top: var(--space-large);
+  margin-top: var(--space-large);
+}
