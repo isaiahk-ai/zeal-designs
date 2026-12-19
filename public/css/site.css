@@ -994,6 +994,19 @@ html {
   color: #5a3a22;
 }
 
+/* ---------- Project detail hero ---------- */
+
+.project-hero {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: min(100%, 52rem);
+  max-height: 60vh;
+  margin: var(--space-large) auto;
+  border-radius: var(--border-radius);
+  border: 1px solid var(--colour-border);
+}
+
 /* ---------- Project gallery ---------- */
 
 .project-grid {

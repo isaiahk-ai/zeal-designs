@@ -12,10 +12,11 @@
         @endif
 
         <img
+            class="project-hero"
             src="/storage/{{ ltrim($project->image_path, '/') }}"
             alt="{{ $project->image_alt }}"
-            width="1200"
-            height="900"
+            width="{{ $imgDims[0] ?? 1200 }}"
+            height="{{ $imgDims[1] ?? 900 }}"
             decoding="async"
         >
 

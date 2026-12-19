@@ -17,8 +17,20 @@ class ProjectController extends Controller
 
     public function show(Project $project)
     {
+        $imgDims = null;
+
+        if ($project->image_path) {
+            $path = public_path('storage/' . ltrim($project->image_path, '/'));
+
+            if (is_file($path)) {
+                $info = getimagesize($path);
+                $imgDims = [$info[0], $info[1]];
+            }
+        }
+
         return view('work.show', [
             'project' => $project,
+            'imgDims' => $imgDims,
         ]);
     }
 }
