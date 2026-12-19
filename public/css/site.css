@@ -1017,21 +1017,30 @@ html {
   border: 1px solid var(--colour-border);
 }
 
-/* Portrait projects: image beside the text so neither floats in dead space */
+/* Portrait projects: text left, image right — close together, image prominent */
 .project-detail--portrait .project-hero {
-  max-height: 68vh;
+  max-height: 75vh;
   margin: 0 auto;
 }
 
 @media (min-width: 860px) {
   .project-detail--portrait {
-    grid-template-columns: minmax(0, 44fr) minmax(0, 56fr);
-    gap: var(--space-section);
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: var(--space-large);
     align-items: start;
+  }
+
+  .project-detail--portrait .project-detail__media {
+    order: 2;
+  }
+
+  .project-detail--portrait .project-detail__body {
+    order: 1;
   }
 
   .project-detail--portrait .project-hero {
     margin: 0;
+    max-height: 85vh;
   }
 }
 

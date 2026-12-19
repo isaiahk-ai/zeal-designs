@@ -21,7 +21,7 @@ class ProjectSeeder extends Seeder
             'category' => 'Interiors',
             'location' => NULL,
             'summary' => 'Floor-to-ceiling white fitted wardrobe with open shelving, hanging space and soft-close drawers, built to the room\'s exact measurements.',
-            'description' => 'A clean, full-height fitted wardrobe designed around the room\\u2019s dimensions \\u2014 open shelving on one side, generous hanging space in the centre and a stack of soft-close drawers below.
+            'description' => 'A clean, full-height fitted wardrobe designed around the room\’s dimensions \— open shelving on one side, generous hanging space in the centre and a stack of soft-close drawers below.
 
 Finished in a durable white laminate that keeps the space bright and easy to keep tidy.',
             'image_path' => 'projects/2c34a187458269b65bdb72ce8b482ae84484417b.jpg',
@@ -36,7 +36,7 @@ Finished in a durable white laminate that keeps the space bright and easy to kee
             'summary' => 'Recessed gypsum ceiling with slatted timber inlays and a square wood-panel centrepiece, finished with clean painted edges.',
             'description' => 'A layered gypsum ceiling design combining smooth painted trays with warm slatted timber inlays and a recessed wood-panel centrepiece.
 
-The timber details line up with the room\\u2019s window frames, tying the ceiling into the rest of the joinery.',
+The timber details line up with the room\’s window frames, tying the ceiling into the rest of the joinery.',
             'image_path' => 'projects/af061bf7e11e355ec5fd17174f3c1d8cc39568dc.jpg',
             'image_alt' => 'Gypsum ceiling with slatted timber inlays and a square wood-panel centrepiece by Zeal Designs.',
             'sort_order' => 2,
@@ -112,7 +112,7 @@ All fittings were measured and installed on site for a tight, watertight finish.
             'category' => 'Interiors',
             'location' => NULL,
             'summary' => 'Grey fitted wardrobe interior with deep drawers, adjustable shelving and hanging space arranged for everyday use.',
-            'description' => 'The inside of a fitted wardrobe finished in warm grey \\u2014 a column of deep drawers, open shelving and full-height hanging space.
+            'description' => 'The inside of a fitted wardrobe finished in warm grey \— a column of deep drawers, open shelving and full-height hanging space.
 
 Layout planned around what the client actually stores, so everything has its place.',
             'image_path' => 'projects/1931deb6fa2e4a63383f75c40335cf34052df2f7.jpg',
@@ -153,7 +153,7 @@ A quiet spot to sit that doubles as hidden storage for a busy room.',
             'summary' => 'Fitted wardrobe with a full-length mirrored door, internal drawers and shelving in a compact bedroom.',
             'description' => 'A fitted wardrobe with a full-length mirror door that doubles the feeling of space in a compact bedroom.
 
-Inside: a run of drawers, shelving and hanging space, all built to the room\\u2019s exact height.',
+Inside: a run of drawers, shelving and hanging space, all built to the room\’s exact height.',
             'image_path' => 'projects/cf761f8bacd9ed5816e5f29b764511f6b9320c98.jpg',
             'image_alt' => 'Fitted wardrobe with full-length mirrored door, drawers and shelving by Zeal Designs.',
             'sort_order' => 11,
@@ -218,7 +218,7 @@ Generous storage that keeps the window line clear and the room organised.',
             'summary' => 'Tall narrow cabinet with open shelving, sized to fit an awkward alcove beside a doorway.',
             'description' => 'A tall, narrow storage cabinet with deep open shelves, built to use an awkward alcove beside a doorway.
 
-Custom sizing means no wasted centimetres \\u2014 the unit fits the space exactly.',
+Custom sizing means no wasted centimetres \— the unit fits the space exactly.',
             'image_path' => 'projects/b0895beebe2ae38f2ca11a168b2883de88f84155.jpg',
             'image_alt' => 'Tall narrow wooden cabinet with open shelving built by Zeal Designs.',
             'sort_order' => 16,
