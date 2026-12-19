@@ -1027,29 +1027,23 @@ html {
   .project-detail--portrait {
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
     gap: var(--space-large);
-    /* default stretch: the media cell matches the text column's height */
+    align-items: start;
   }
 
   .project-detail--portrait .project-detail__media {
     order: 2;
-    position: relative;
-    min-height: 50vh;
   }
 
   .project-detail--portrait .project-detail__body {
     order: 1;
   }
 
-  /* Fill the column edge-to-edge, cropped to the text height (cover) */
+  /* Uncropped: image fills its column edge-to-edge at natural ratio */
   .project-detail--portrait .project-hero {
-    position: absolute;
-    inset: 0;
     width: 100%;
-    height: 100%;
+    height: auto;
     max-height: none;
     margin: 0;
-    object-fit: cover;
-    object-position: center;
   }
 }
 
