@@ -11,32 +11,38 @@
             <p class="eyebrow">{{ $project->location }}</p>
         @endif
 
-        <img
-            class="project-hero"
-            src="/storage/{{ ltrim($project->image_path, '/') }}"
-            alt="{{ $project->image_alt }}"
-            width="{{ $imgDims[0] ?? 1200 }}"
-            height="{{ $imgDims[1] ?? 900 }}"
-            decoding="async"
-        >
+        <div class="project-detail{{ ! empty($portrait) ? ' project-detail--portrait' : '' }}">
+            <div class="project-detail__media">
+                <img
+                    class="project-hero"
+                    src="/storage/{{ ltrim($project->image_path, '/') }}"
+                    alt="{{ $project->image_alt }}"
+                    width="{{ $imgDims[0] ?? 1200 }}"
+                    height="{{ $imgDims[1] ?? 900 }}"
+                    decoding="async"
+                >
+            </div>
 
-        @if ($project->summary)
-            <p>{{ $project->summary }}</p>
-        @endif
+            <div class="project-detail__body">
+                @if ($project->summary)
+                    <p>{{ $project->summary }}</p>
+                @endif
 
-        @if ($project->description)
-            {!! nl2br(e($project->description)) !!}
-        @endif
+                @if ($project->description)
+                    {!! nl2br(e($project->description)) !!}
+                @endif
 
-        <p>
-            <a class="button button--primary" href="{{ route('contact') }}">
-                Discuss a similar project
-            </a>
-        </p>
+                <p>
+                    <a class="button button--primary" href="{{ route('contact') }}">
+                        Discuss a similar project
+                    </a>
+                </p>
 
-        <p>
-            <a href="{{ route('work') }}">Back to all work</a>
-        </p>
+                <p>
+                    <a href="{{ route('work') }}">Back to all work</a>
+                </p>
+            </div>
+        </div>
     </article>
     @section('og_image', Storage::disk('public')->url($project->image_path))
 

@@ -994,17 +994,45 @@ html {
   color: #5a3a22;
 }
 
-/* ---------- Project detail hero ---------- */
+/* ---------- Project detail ---------- */
+
+.project-detail {
+  display: grid;
+  gap: var(--space-large);
+}
+
+.project-detail__media,
+.project-detail__body {
+  min-width: 0;
+}
 
 .project-hero {
   display: block;
   width: auto;
   height: auto;
-  max-width: min(100%, 52rem);
+  max-width: 100%;
   max-height: 60vh;
-  margin: var(--space-large) auto;
+  margin: 0 auto;
   border-radius: var(--border-radius);
   border: 1px solid var(--colour-border);
+}
+
+/* Portrait projects: image beside the text so neither floats in dead space */
+.project-detail--portrait .project-hero {
+  max-height: 68vh;
+  margin: 0 auto;
+}
+
+@media (min-width: 860px) {
+  .project-detail--portrait {
+    grid-template-columns: minmax(0, 44fr) minmax(0, 56fr);
+    gap: var(--space-section);
+    align-items: start;
+  }
+
+  .project-detail--portrait .project-hero {
+    margin: 0;
+  }
 }
 
 /* ---------- Project gallery ---------- */

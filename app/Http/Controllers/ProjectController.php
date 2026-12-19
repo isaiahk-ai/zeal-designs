@@ -31,6 +31,7 @@ class ProjectController extends Controller
         return view('work.show', [
             'project' => $project,
             'imgDims' => $imgDims,
+            'portrait' => $imgDims !== null && $imgDims[1] > $imgDims[0],
         ]);
     }
 }
