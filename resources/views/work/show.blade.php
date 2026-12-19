@@ -5,10 +5,12 @@
 
 @section('content')
     <article>
-        <h1>{{ $project->title }}</h1>
+        @if (empty($portrait))
+            <h1>{{ $project->title }}</h1>
 
-        @if ($project->location)
-            <p class="eyebrow">{{ $project->location }}</p>
+            @if ($project->location)
+                <p class="eyebrow">{{ $project->location }}</p>
+            @endif
         @endif
 
         <div class="project-detail{{ ! empty($portrait) ? ' project-detail--portrait' : '' }}">
@@ -24,6 +26,14 @@
             </div>
 
             <div class="project-detail__body">
+                @if (! empty($portrait))
+                    <h1>{{ $project->title }}</h1>
+
+                    @if ($project->location)
+                        <p class="eyebrow">{{ $project->location }}</p>
+                    @endif
+                @endif
+
                 @if ($project->summary)
                     <p>{{ $project->summary }}</p>
                 @endif

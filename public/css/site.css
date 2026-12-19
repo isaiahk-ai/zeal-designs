@@ -1025,7 +1025,7 @@ html {
 
 @media (min-width: 860px) {
   .project-detail--portrait {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    grid-template-columns: minmax(0, 1fr) auto;
     gap: var(--space-large);
     align-items: start;
   }
@@ -1038,11 +1038,13 @@ html {
     order: 1;
   }
 
-  /* Uncropped: image fills its column edge-to-edge at natural ratio */
+  /* Whole image visible above the fold: height fits the space under the
+     header, column hugs the image width so there is no dead space. */
   .project-detail--portrait .project-hero {
-    width: 100%;
+    width: auto;
     height: auto;
-    max-height: none;
+    max-width: 100%;
+    max-height: calc(100vh - 11rem);
     margin: 0;
   }
 }
