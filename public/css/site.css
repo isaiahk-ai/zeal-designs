@@ -1410,11 +1410,20 @@ input[type="file"] {
 }
 
 /* ---------- About: two-column layout, country blocks, gallery, tagline ---------- */
-.about-layout {
+.about-story {
+  display: grid;
+  gap: var(--space-section);
+}
+
+.story-row {
   display: grid;
   grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
   gap: var(--space-section);
   align-items: start;
+}
+
+.story-row--flip .story-media {
+  order: -1;
 }
 
 .country-grid {
@@ -1442,17 +1451,11 @@ input[type="file"] {
   color: var(--colour-text);
 }
 
-.about-gallery {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-medium);
-}
-
-.about-gallery figure {
+.story-media {
   margin: 0;
 }
 
-.about-gallery img {
+.story-media img {
   display: block;
   width: 100%;
   height: auto;
@@ -1460,7 +1463,7 @@ input[type="file"] {
   border: 1px solid var(--colour-border);
 }
 
-.about-gallery figcaption {
+.story-media figcaption {
   margin-top: 0.4rem;
   font-size: 0.85rem;
   color: var(--colour-muted);
@@ -1477,9 +1480,13 @@ input[type="file"] {
 }
 
 @media (max-width: 900px) {
-  .about-layout {
+  .story-row {
     grid-template-columns: 1fr;
     gap: var(--space-large);
+  }
+
+  .story-row--flip .story-media {
+    order: 0;
   }
 }
 

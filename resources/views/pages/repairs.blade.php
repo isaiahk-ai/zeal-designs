@@ -4,33 +4,19 @@
 @section('description', 'Furniture repairs, modifications and refinishing for pieces you already own, assessed case by case by ' . config('site.name') . '.')
 
 @section('content')
-    {{-- Header --}}
+    {{-- Header — heading left, workshop photo right --}}
     <section aria-labelledby="repairs-heading">
-        <p class="eyebrow">Repairs &amp; restoration</p>
-        <h1 id="repairs-heading">Repairs for furniture you already own.</h1>
-
-        <p>
-            Repair, modification and refinishing work for furniture you already own.
-            Each piece is assessed case by case — send a photograph and a description
-            of the problem and we will advise what is possible.
-        </p>
-    </section>
-
-    {{-- Workshop split --}}
-    <section aria-labelledby="repairs-assess-heading">
         <div class="about-split">
-            <img class="about-media"
-                 src="/images/work/about-workshop.jpg"
-                 alt="{{ config('site.about_alt') }}"
-                 width="899" height="674" loading="lazy" decoding="async">
             <div class="about-text">
-                <p class="eyebrow">Case by case</p>
-                <h2 id="repairs-assess-heading">Every piece is assessed on its own.</h2>
+                <p class="eyebrow">Repairs &amp; restoration</p>
+                <h1 id="repairs-heading">Repairs for furniture you already own.</h1>
+
                 <p>
-                    Send a photograph and a note on what is wrong or what you want
-                    changed. We advise what is possible, what the work involves, and
-                    what it would cost — before you commit to anything.
+                    Repair, modification and refinishing work for furniture you already own.
+                    Each piece is assessed case by case — send a photograph and a description
+                    of the problem and we will advise what is possible.
                 </p>
+
                 @if (config('site.whatsapp'))
                     <p>
                         <a class="link-arrow"
@@ -39,6 +25,11 @@
                     </p>
                 @endif
             </div>
+
+            <img class="about-media"
+                 src="/images/work/about-workshop.jpg"
+                 alt="{{ config('site.about_alt') }}"
+                 width="899" height="674" loading="lazy" decoding="async">
         </div>
     </section>
 
